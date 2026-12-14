@@ -24,3 +24,8 @@ Thumbs.db
 
 # Data and generated vector database
 data/
+
+# Pytest cache
+.pytest_cache/
+
+
