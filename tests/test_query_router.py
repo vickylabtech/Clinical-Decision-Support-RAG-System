@@ -5,7 +5,7 @@ from app.routing.query_router import QueryIntent, QueryRouter
 
 class QueryRouterTests(unittest.TestCase):
     def setUp(self):
-        self.router = QueryRouter()
+        self.router = QueryRouter(known_drugs=["Warfarin", "Metformin", "Apixaban"])
 
     def test_single_drug_question_routes_to_existing_qa(self):
         result = self.router.classify("What are the contraindications of Warfarin?")
